@@ -5,6 +5,8 @@ buildscript {
     repositories {
         google()
         mavenCentral()
+        // For AppMetrica Gradle plugins
+        maven { url "https://ads.maven.yandex.net/" }
     }
 
     dependencies {
@@ -16,6 +18,8 @@ rootProject.allprojects {
     repositories {
         google()
         mavenCentral()
+        // For AppMetrica Gradle plugins
+        maven { url "https://ads.maven.yandex.net/" }
     }
 }
 
@@ -53,7 +57,7 @@ dependencies {
     implementation("io.appmetrica.analytics:push-provider-api:4.3.0")
     implementation("io.appmetrica.analytics:push-provider-firebase:4.3.0")
 
-    testImplementation("io.appmetrica.gradle:android-test-utils:2.0.0-beta+131")
+    testImplementation("io.appmetrica.gradle:android-test-utils:2.0.0-beta+136")
 }
 
 // Required for Robolectric on JDK 17+: https://robolectric.org/getting-started/
