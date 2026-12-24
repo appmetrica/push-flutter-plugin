@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'appmetrica_push_plugin'
-  s.version          = '3.2.0'
+  s.version          = '4.0.0'
   s.summary          = 'AppMetrica Push SDK for Flutter'
   s.homepage         = 'https://appmetrica.io'
   s.license          = { :type => 'PROPRIETARY', :file => '../LICENSE' }
@@ -13,8 +13,8 @@ Pod::Spec.new do |s|
   s.source_files = 'appmetrica_push_plugin/Sources/appmetrica_push_plugin/**/*.{h,m}'
   s.public_header_files = 'appmetrica_push_plugin/Sources/appmetrica_push_plugin/include/**/*.h'
   s.dependency 'Flutter'
-  s.dependency 'AppMetricaCore', '~> 6.2'
-  s.dependency 'AppMetricaPush', '~> 3.4'
+  s.dependency 'AppMetricaCore', '>= 6.2.1', '< 8.0'
+  s.dependency 'AppMetricaPush', '>= 3.4.0', '< 5.0'
   s.static_framework = true
   s.platform = :ios, '15.0'
 

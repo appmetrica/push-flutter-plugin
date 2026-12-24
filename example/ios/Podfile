@@ -32,6 +32,11 @@ target 'Runner' do
   use_modular_headers!
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  if ENV['APPMETRICA_PUSH_IOS_NATIVE_PIN'] == 'true'
+    pod 'AppMetricaPush', '3.4.0'
+  end
+
   target 'RunnerTests' do
     inherit! :search_paths
   end
@@ -41,7 +46,11 @@ target 'NotificationServiceExtension' do
 #   use_frameworks!
 
   if ENV['ADD_APPMETRICA_PUSH_TO_EXTENSION'] == 'true'
-    pod 'AppMetricaPush'
+    if ENV['APPMETRICA_PUSH_IOS_NATIVE_PIN'] == 'true'
+      pod 'AppMetricaPush', '3.4.0'
+    else
+      pod 'AppMetricaPush'
+    end
   end
 end
 

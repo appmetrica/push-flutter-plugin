@@ -3,9 +3,13 @@
 * Versions are sorted by semver (newest to oldest)
 ```
 
-## `3.2.0`
+## `4.0.0`
 
+- Updated supported [appmetrica_plugin](https://pub.dev/packages/appmetrica_plugin) version to `5.0.0`.
 - iOS: do not send the APNs token to AppMetrica from `didRegisterForRemoteNotifications` until AppMetrica is activated. The token is stored and sent on Dart `AppMetricaPush.activate`, which avoids a crash if AppMetrica is not initialized yet.
+- Native SDK versions:
+  - Android: 4.3.0
+  - iOS: >= 3.4.0, < 5.0
 
 ## `3.1.0`
 

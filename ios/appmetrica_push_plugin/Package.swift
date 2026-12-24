@@ -14,11 +14,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/appmetrica/appmetrica-sdk-ios",
-            "6.2.0"..<"7.0.0"
+            "6.2.1"..<"8.0.0"
         ),
         .package(
             url: "https://github.com/appmetrica/push-sdk-ios",
-            .upToNextMajor(from: "3.4.0")
+            "3.4.0"..<"5.0.0"
         ),
     ],
     targets: [
