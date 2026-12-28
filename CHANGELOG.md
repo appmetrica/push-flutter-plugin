@@ -3,6 +3,8 @@
 * Versions are sorted by semver (newest to oldest)
 ```
 
+## `4.1.0`
+
 ## `4.0.0`
 
 - Updated supported [appmetrica_plugin](https://pub.dev/packages/appmetrica_plugin) version to `5.0.0`.
